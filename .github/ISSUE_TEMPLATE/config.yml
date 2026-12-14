@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用帮助 / Help
+    url: https://onischolar.com/desktop/help
+    about: 常见问题与使用说明 · Guides and answers
+  - name: 账号与付费 / Account & billing
+    url: mailto:support@onischolar.com
+    about: 账号、会员与发票相关问题请发邮件 · Email us about accounts, plans and invoices
+  - name: 交流讨论 / Discussions
+    url: https://github.com/onischolar/onischolar/discussions
+    about: 提问、分享与想法 · Questions, ideas and show-and-tell

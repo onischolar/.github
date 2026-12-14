@@ -1,0 +1,46 @@
+name: 问题反馈 / Bug report
+description: 软件出错、结果不对或无法使用 · Something is broken or wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请不要在这里填写账号、密钥或论文全文等隐私内容；涉及账号与付费的问题请发邮件至 support@onischolar.com。
+        Please do not post account details, keys or unpublished text here. For account and billing questions, email support@onischolar.com.
+  - type: input
+    id: version
+    attributes:
+      label: OniScholar 版本 / Version
+      description: 设置 → 关于 · Settings → About
+      placeholder: "0.12.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 系统 / Platform
+      options: [macOS (Apple 芯片), macOS (Intel), Windows]
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及功能 / Area
+      options: [文献库 Library, 阅读器 Reader, 写作与排版 Writing & typesetting, Word 插件, WPS 插件, 浏览器扩展 Browser extension, 云同步 Cloud sync, AI 功能 AI features, AI 智能体 / Skill, 其他 Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 你做了什么、期望看到什么、实际看到什么。截图很有帮助。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
