@@ -4,7 +4,7 @@
 
 ### OniScholar
 
-**Reference management for the AI era**
+**Reference management, rebuilt for AI agents**
 
 Collect, read, cite, write and typeset in one app, while AI agents such as Codex and Claude Code manage your library directly. Free on macOS and Windows.
 

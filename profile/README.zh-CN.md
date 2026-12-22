@@ -4,7 +4,7 @@
 
 ### OniScholar
 
-**AI 时代的文献管理**
+**为 AI 智能体打造的文献管理**
 
 收集、阅读、引用、写作与排版，一个软件完成，Codex、Claude Code 等 AI 智能体可以直接管理你的文献库。Mac 与 Windows 免费使用。
 

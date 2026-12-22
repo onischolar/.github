@@ -4,7 +4,7 @@
 
 ### OniScholar
 
-**AI 時代的文獻管理**
+**為 AI 智能體打造的文獻管理**
 
 收集、閱讀、引用、寫作與排版，一個軟體完成，Codex、Claude Code 等 AI 智能體可以直接管理你的文獻庫。Mac 與 Windows 免費使用。
 
